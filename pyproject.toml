@@ -1,0 +1,29 @@
+[project]
+name = "comfy-api-executors-nodes"
+version = "1.0.0"
+description = "Custom nodes for ComfyUI that enable workflow execution via API (internal or external), as well as input/output handling and workflow selection."
+requires-python = ">=3.8"
+dependencies = [
+    "moviepy>=1.0.3",
+    "requests>=2.28.0"
+]
+classifiers = [
+    "Operating System :: OS Independent"
+]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[project.urls]
+# Repository = "https://github.com/username/comfy-api-executors-nodes"
+# Documentation = "https://github.com/username/comfy-api-executors-nodes/wiki"
+# "Bug Tracker" = "https://github.com/username/comfy-api-executors-nodes/issues"
+
+[tool.comfy]
+# PublisherId = "your-publisher-id"
+DisplayName = "Comfy API Executors Nodes"
+# Icon = "https://raw.githubusercontent.com/username/repo/main/icon.png"
+# Banner = "https://raw.githubusercontent.com/username/repo/main/banner.png"
+# requires-comfyui = ">=1.0.0"
+

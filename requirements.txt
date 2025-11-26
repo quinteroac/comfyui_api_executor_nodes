@@ -1,0 +1,9 @@
+# Dependencias para Experimental_Nodes
+# Instalar con: pip install -r requirements.txt
+
+# Para preview de video usando moviepy
+moviepy>=1.0.3
+
+# Para peticiones HTTP (puede que ya esté instalado con ComfyUI)
+requests>=2.28.0
+
